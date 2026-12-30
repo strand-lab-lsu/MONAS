@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="logo/monas-logo-white.svg">
+  <img src="logo/monas-logo-color.svg" alt="MONAS: Microdosimetry-based modeling for RBE assessment" width="420">
+</picture>
+
 # MONAS
 ## Standalone
 C++ toolkit that calculates cell survival and dose dependent RBE from microdosimetric spectrum from TOPAS MC simulation. 
